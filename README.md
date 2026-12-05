@@ -57,7 +57,7 @@ flowchart LR
 ## 📁 Project Structure
 
 ```text
-SQL-To-MongoDB-project/
+sql-mongodb-query-converter/
 ├── main.py                  # Streamlit app: direction toggle, input boxes, rendering
 └── converter/
     ├── sql_to_mongo.py      # sql_to_mongo(sql: str) -> dict
@@ -74,8 +74,8 @@ SQL-To-MongoDB-project/
 ### Installation
 
 ```bash
-git clone https://github.com/DevinSH436/SQL-To-MongoDB-project.git
-cd SQL-To-MongoDB-project
+git clone https://github.com/DevinSH436/sql-mongodb-query-converter.git
+cd sql-mongodb-query-converter
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install streamlit
